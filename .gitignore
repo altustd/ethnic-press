@@ -1,0 +1,6 @@
+data/processed/
+output/
+__pycache__/
+*.pyc
+.env
+.pixi/
